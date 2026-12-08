@@ -1,0 +1,22 @@
+# Based on the .gitignore of CIT123-GE-Subnetting-PacketTracer.
+# Only the lab sheets, the Packet Tracer networks and the README pictures are published.
+
+# Word / Office lock and temp files (created while a document is open)
+~$*
+*.tmp
+
+# Packet Tracer backups
+*.pkt.bak
+
+# Wireshark captures (real traffic)
+*.pcap
+*.pcapng
+
+# Archives and lecture slides
+*.zip
+*.pptx
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
